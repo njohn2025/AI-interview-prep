@@ -20,3 +20,14 @@ export type GradeResponse = {
   betterAnswer: string;
   nextSteps: string[];
 };
+
+export type Attempt = {
+  id: string;
+  createdAt: string;
+  mode: Mode;
+  question: string;
+  rubric: RubricItem[];
+  hints: string[];
+  answer: string;
+  feedback: GradeResponse;
+};
